@@ -1,0 +1,8 @@
+package Adapter.Exemple;
+
+public interface Icarre {
+    public abstract float Aire();
+    public abstract float Perimetre();
+
+
+}
